@@ -16,6 +16,7 @@ import {
   UserCog,
   Megaphone,
   MessageSquare,
+  Clapperboard,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -64,6 +65,11 @@ const navigation = [
     name: "Team",
     href: "/admin/team",
     icon: UserCog,
+  },
+  {
+    name: "Admin Studio",
+    href: "/admin/studio",
+    icon: Clapperboard,
   },
   {
     name: "Studio",

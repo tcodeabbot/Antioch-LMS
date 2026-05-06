@@ -1,5 +1,16 @@
 import { defineField, defineType } from "sanity";
 
+export const quizAnswerType = defineType({
+  name: "quizAnswer",
+  title: "Quiz Answer",
+  type: "object",
+  fields: [
+    defineField({ name: "questionIndex", title: "Question Index", type: "number" }),
+    defineField({ name: "selectedAnswer", title: "Selected Answer", type: "string" }),
+    defineField({ name: "isCorrect", title: "Is Correct", type: "boolean" }),
+  ],
+});
+
 export const quizQuestionType = defineType({
   name: "quizQuestion",
   title: "Quiz Question",
@@ -81,16 +92,7 @@ export const quizAttemptType = defineType({
       name: "answers",
       title: "Answers",
       type: "array",
-      of: [
-        {
-          type: "object",
-          fields: [
-            defineField({ name: "questionIndex", type: "number", title: "Question Index" }),
-            defineField({ name: "selectedAnswer", type: "string", title: "Selected Answer" }),
-            defineField({ name: "isCorrect", type: "boolean", title: "Is Correct" }),
-          ],
-        },
-      ],
+      of: [{ type: "quizAnswer" }],
     }),
     defineField({
       name: "score",

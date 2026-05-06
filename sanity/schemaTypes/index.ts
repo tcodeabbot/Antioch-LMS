@@ -11,7 +11,8 @@ import { categoryType } from "./categoryType";
 import { lessonCompletionType } from "./lessonCompletionType";
 import { lessonNoteType } from "./lessonNoteType";
 import { lessonCommentType } from "./lessonCommentType";
-import { quizQuestionType, quizAttemptType } from "./quizType";
+import { quizQuestionType, quizAttemptType, quizAnswerType } from "./quizType";
+import { studentAddressType } from "./studentAddressType";
 import { lessonBookmarkType } from "./lessonBookmarkType";
 import { studySessionType } from "./studySessionType";
 import { notificationType } from "./notificationType";
@@ -30,6 +31,8 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     lessonCompletionType,
     lessonNoteType,
     lessonCommentType,
+    studentAddressType,
+    quizAnswerType,
     quizQuestionType,
     quizAttemptType,
     lessonBookmarkType,
